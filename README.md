@@ -6,7 +6,7 @@ Blog statique de quatre pages, publié par GitHub Pages à `https://elricsonn.gi
 |---|---|
 | `index.html` | accueil : bandeau, liste des articles, encart du roman |
 | `bienvenue.html`, `le-diable-rouge.html` | les deux articles (2018) |
-| `a-propos.html` | « À propos » ; reprend aujourd'hui le texte de « Bienvenue » |
+| `a-propos.html` | « À propos » : le sens du nom et le but du site (texte validé par Pascal le 18/12/2026) |
 | `ds/` | feuille de style commune à plusieurs sites d'Elricsonn |
 | `site.css` | ce qui est propre à ce site |
 | `images/` | fond du bandeau, illustrations des articles, couverture du roman |
